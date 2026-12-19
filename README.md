@@ -1,5 +1,7 @@
 # AI Compute & GPU Queue Telemetry Dashboard
 
+[![CI](https://github.com/nazaa-arch/ai-compute-gpu-queue-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ai-compute-gpu-queue-telemetry/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Zero-dependency Python telemetry engine and Next.js observability dashboard for monitoring **GPU compute & VRAM utilization**, **RAG ingestion/retrieval job queues**, and **LLM token costs**, with native **Prometheus (`0.0.4`)** and **Grafana Loki** push/LogQL support.
 
 ## Purpose
